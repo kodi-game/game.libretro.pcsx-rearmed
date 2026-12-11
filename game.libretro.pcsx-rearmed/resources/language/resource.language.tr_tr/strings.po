@@ -1185,22 +1185,6 @@ msgctxt "#30329"
 msgid "Height only"
 msgstr ""
 
-#~ msgctxt "#30095"
-#~ msgid "Specify which BIOS to use. 'Auto' will attempt to load a real bios file from the frontend 'system' directory, falling back to high level emulation if unavailable. 'HLE' forces high level BIOS emulation. It is recommended to use an official bios file for better compatibility."
-#~ msgstr "Gerçek bios dosyasını (varsa) veya öykünmüş bios'u (HLE) kullanmanızı sağlar. Daha iyi uyumluluk için resmi bios dosyasını kullanmanız önerilir."
-
-#~ msgctxt "#30139"
-#~ msgid "Render games that do not already run in high resolution video modes (480i, 512i) at twice the native internal resolution. Improves the fidelity of 3D models at the expense of increased performance requirements. 2D elements are generally unaffected by this setting."
-#~ msgstr "Düşük performans pahasına çift çözünürlükte işler."
-
-#~ msgctxt "#30141"
-#~ msgid "('Enhanced Resolution' Hack) Solves some texturing issues in some games in Enhanced Resolution mode. May cause a small performance hit."
-#~ msgstr ""
-
-#~ msgctxt "#30307"
-#~ msgid "Enh. Res. Texture Fixup"
-#~ msgstr ""
-
 #~ msgctxt "#30015"
 #~ msgid "(GPU) Show Interlaced Video"
 #~ msgstr "Interlacing Mode'u etkinleştir"
@@ -1229,62 +1213,10 @@ msgstr ""
 #~ msgid "(GPU) Enhanced Resolution"
 #~ msgstr "Geliştirilmiş Çözünürlük"
 
-#~ msgctxt "#30018"
-#~ msgid "(GPU) Odd/Even Bit Hack"
-#~ msgstr ""
+#~ msgctxt "#30095"
+#~ msgid "Specify which BIOS to use. 'Auto' will attempt to load a real bios file from the frontend 'system' directory, falling back to high level emulation if unavailable. 'HLE' forces high level BIOS emulation. It is recommended to use an official bios file for better compatibility."
+#~ msgstr "Gerçek bios dosyasını (varsa) veya öykünmüş bios'u (HLE) kullanmanızı sağlar. Daha iyi uyumluluk için resmi bios dosyasını kullanmanız önerilir."
 
-#~ msgctxt "#30019"
-#~ msgid "(GPU) Expand Screen Width"
-#~ msgstr ""
-
-#~ msgctxt "#30020"
-#~ msgid "(GPU) Ignore Brightness Color"
-#~ msgstr ""
-
-#~ msgctxt "#30021"
-#~ msgid "(GPU) Disable Coordinate Check"
-#~ msgstr ""
-
-#~ msgctxt "#30022"
-#~ msgid "(GPU) Lazy Screen Update"
-#~ msgstr ""
-
-#~ msgctxt "#30023"
-#~ msgid "(GPU) Repeat Flat Tex Triangles"
-#~ msgstr ""
-
-#~ msgctxt "#30024"
-#~ msgid "(GPU) Draw Tex-Quads as Triangles"
-#~ msgstr ""
-
-#~ msgctxt "#30025"
-#~ msgid "(GPU) Fake 'GPU Busy' States"
-#~ msgstr ""
-
-#~ msgctxt "#30026"
-#~ msgid "(GPU) Texture Blending"
-#~ msgstr ""
-
-#~ msgctxt "#30027"
-#~ msgid "(GPU) Lighting Effects"
-#~ msgstr ""
-
-#~ msgctxt "#30028"
-#~ msgid "(GPU) Fast Lighting"
-#~ msgstr ""
-
-#~ msgctxt "#30063"
-#~ msgid "(GPU) Enhanced Resolution Texture Adjustment"
-#~ msgstr ""
-
-#~ msgctxt "#30075"
-#~ msgid "(GPU) Old renderer"
-#~ msgstr ""
-
-#~ msgctxt "#30078"
-#~ msgid "(GPU) Skip every 2nd line"
-#~ msgstr ""
-
-#~ msgctxt "#30302"
-#~ msgid "(Hack) Disable Pipeline Delays"
-#~ msgstr ""
+#~ msgctxt "#30139"
+#~ msgid "Render games that do not already run in high resolution video modes (480i, 512i) at twice the native internal resolution. Improves the fidelity of 3D models at the expense of increased performance requirements. 2D elements are generally unaffected by this setting."
+#~ msgstr "Düşük performans pahasına çift çözünürlükte işler."
