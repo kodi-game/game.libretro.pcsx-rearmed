@@ -265,10 +265,6 @@ msgctxt "#30094"
 msgid "Auto"
 msgstr "Automaticky"
 
-msgctxt "#30095"
-msgid "Specify which BIOS to use. 'Auto' will attempt to load a real bios file from the frontend 'system' directory, falling back to high level emulation if unavailable. 'HLE' forces high level BIOS emulation. It is recommended to use an official bios file for better compatibility."
-msgstr "Určete, který BIOS se má použít. „Automaticky“ se pokusí načíst skutečný soubor BIOSu z adresáře systému frontendu a při jeho nedostupnosti použije emulaci BIOSu na vysoké úrovni. „HLE“ vynutí emulaci BIOSu na vysoké úrovni. Pro lepší kompatibilitu se doporučuje použít oficiální soubor BIOSu."
-
 msgctxt "#30096"
 msgid "When using a custom BIOS file, enables the display of its file name in the OSD. Also specifies whether to show the BIOS logo when starting or selecting Reset. Warning: Enabling the logo may reduce game compatibility."
 msgstr "Při použití vlastního souboru BIOSu povolí zobrazení jeho názvu v OSD. Určuje také, zda se má při spuštění nebo výběru možnosti Reset zobrazit logo BIOSu. Upozornění: povolení loga může snížit kompatibilitu hry."
@@ -441,17 +437,9 @@ msgctxt "#30138"
 msgid "When enabled, games that run in high resolution video modes (480i, 512i) will produced interlaced video output. While this displays correctly on CRT televisions, it will produce artifacts on modern displays. When disabled, all video is output in progressive format. Note: there are games that will glitch is this is off."
 msgstr "Je-li povoleno, hry běžící ve videorežimech s vysokým rozlišením (480i, 512i) budou vytvářet prokládaný video výstup. Na CRT televizorech se zobrazí správně, ale na moderních displejích bude obsahovat artefakty. Je-li zakázáno, veškeré video se bude zobrazovat progresivně. Poznámka: některé hry budou při zakázání této volby mít chyby."
 
-msgctxt "#30139"
-msgid "Render games that do not already run in high resolution video modes (480i, 512i) at twice the native internal resolution. Improves the fidelity of 3D models at the expense of increased performance requirements. 2D elements are generally unaffected by this setting."
-msgstr "Vykreslovat hry, které již neběží ve videorežimech s vysokým rozlišením (480i, 512i), ve dvojnásobném nativním interním rozlišení. Zlepšuje věrnost 3D modelů za cenu vyšších nároků na výkon. 2D prvky toto nastavení obecně neovlivní."
-
 msgctxt "#30140"
 msgid "('Enhanced Resolution' Hack) Improves performance but reduces compatibility and may cause rendering errors."
 msgstr "(Úprava „Vylepšené rozlišení“) Zlepšuje výkon, ale snižuje kompatibilitu a může způsobit chyby vykreslování."
-
-msgctxt "#30141"
-msgid "('Enhanced Resolution' Hack) Solves some texturing issues in some games in Enhanced Resolution mode. May cause a small performance hit."
-msgstr "(Úprava „Vylepšené rozlišení“) Řeší některé problémy s texturami v některých hrách v režimu Vylepšené rozlišení. Může mírně snížit výkon."
 
 msgctxt "#30142"
 msgid "GPU Plugin (Advanced)"
@@ -1109,10 +1097,6 @@ msgctxt "#30306"
 msgid "Enh. Res. Speed Hack"
 msgstr "Úprava rychlosti vylepšeného rozlišení"
 
-msgctxt "#30307"
-msgid "Enh. Res. Texture Fixup"
-msgstr "Oprava textur ve vylepšeném rozlišení"
-
 msgctxt "#30308"
 msgid "Odd/Even Bit Hack"
 msgstr "Hack lichého/sudého bitu"
@@ -1184,6 +1168,22 @@ msgstr "Předpokládat, že registry GTE nejsou potřeba"
 msgctxt "#30325"
 msgid "Disable GTE Flags"
 msgstr "Zakázat příznaky GTE"
+
+#~ msgctxt "#30095"
+#~ msgid "Specify which BIOS to use. 'Auto' will attempt to load a real bios file from the frontend 'system' directory, falling back to high level emulation if unavailable. 'HLE' forces high level BIOS emulation. It is recommended to use an official bios file for better compatibility."
+#~ msgstr "Určete, který BIOS se má použít. „Automaticky“ se pokusí načíst skutečný soubor BIOSu z adresáře systému frontendu a při jeho nedostupnosti použije emulaci BIOSu na vysoké úrovni. „HLE“ vynutí emulaci BIOSu na vysoké úrovni. Pro lepší kompatibilitu se doporučuje použít oficiální soubor BIOSu."
+
+#~ msgctxt "#30139"
+#~ msgid "Render games that do not already run in high resolution video modes (480i, 512i) at twice the native internal resolution. Improves the fidelity of 3D models at the expense of increased performance requirements. 2D elements are generally unaffected by this setting."
+#~ msgstr "Vykreslovat hry, které již neběží ve videorežimech s vysokým rozlišením (480i, 512i), ve dvojnásobném nativním interním rozlišení. Zlepšuje věrnost 3D modelů za cenu vyšších nároků na výkon. 2D prvky toto nastavení obecně neovlivní."
+
+#~ msgctxt "#30141"
+#~ msgid "('Enhanced Resolution' Hack) Solves some texturing issues in some games in Enhanced Resolution mode. May cause a small performance hit."
+#~ msgstr "(Úprava „Vylepšené rozlišení“) Řeší některé problémy s texturami v některých hrách v režimu Vylepšené rozlišení. Může mírně snížit výkon."
+
+#~ msgctxt "#30307"
+#~ msgid "Enh. Res. Texture Fixup"
+#~ msgstr "Oprava textur ve vylepšeném rozlišení"
 
 #~ msgctxt "#30015"
 #~ msgid "(GPU) Show Interlaced Video"

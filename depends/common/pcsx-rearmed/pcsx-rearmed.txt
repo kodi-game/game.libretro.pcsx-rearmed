@@ -1,1 +1,1 @@
-pcsx-rearmed https://github.com/libretro/pcsx_rearmed/archive/7b0e8f8fadfbce3d170d195b9d9eecaabfa08c8e.tar.gz
+pcsx-rearmed https://github.com/libretro/pcsx_rearmed/archive/739260736b4d6ab22921ffd2391762476199c434.tar.gz

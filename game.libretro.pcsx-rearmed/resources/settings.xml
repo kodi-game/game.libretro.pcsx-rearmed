@@ -52,7 +52,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="pcsx_rearmed_bios" type="string" label="30002" help="30095">
+				<setting id="pcsx_rearmed_bios" type="string" label="30002" help="30326">
 					<level>0</level>
 					<default>auto</default>
 					<constraints>
@@ -540,13 +540,15 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="pcsx_rearmed_neon_enhancement_enable" type="string" label="30305" help="30139">
+				<setting id="pcsx_rearmed_neon_enhancement_enable" type="string" label="30305" help="30327">
 					<level>0</level>
 					<default>disabled</default>
 					<constraints>
 						<options>
 							<option label="13106">disabled</option>
 							<option label="305">enabled</option>
+							<option label="30328">width</option>
+							<option label="30329">height</option>
 						</options>
 					</constraints>
 					<control type="list" format="string" />
@@ -554,17 +556,6 @@
 				<setting id="pcsx_rearmed_neon_enhancement_no_main" type="string" label="30306" help="30140">
 					<level>0</level>
 					<default>disabled</default>
-					<constraints>
-						<options>
-							<option label="13106">disabled</option>
-							<option label="305">enabled</option>
-						</options>
-					</constraints>
-					<control type="list" format="string" />
-				</setting>
-				<setting id="pcsx_rearmed_neon_enhancement_tex_adj_v2" type="string" label="30307" help="30141">
-					<level>0</level>
-					<default>enabled</default>
 					<constraints>
 						<options>
 							<option label="13106">disabled</option>

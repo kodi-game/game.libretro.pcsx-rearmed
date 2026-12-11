@@ -265,10 +265,6 @@ msgctxt "#30094"
 msgid "Auto"
 msgstr "Автоматически"
 
-msgctxt "#30095"
-msgid "Specify which BIOS to use. 'Auto' will attempt to load a real bios file from the frontend 'system' directory, falling back to high level emulation if unavailable. 'HLE' forces high level BIOS emulation. It is recommended to use an official bios file for better compatibility."
-msgstr "Укажите, какой BIOS использовать. «Авто» попытается загрузить реальный файл BIOS из каталога «system» фронтенда, переходя к высокоуровневой эмуляции, если он недоступен. «HLE» принудительно включает высокоуровневую эмуляцию BIOS. Для лучшей совместимости рекомендуется использовать официальный файл BIOS."
-
 msgctxt "#30096"
 msgid "When using a custom BIOS file, enables the display of its file name in the OSD. Also specifies whether to show the BIOS logo when starting or selecting Reset. Warning: Enabling the logo may reduce game compatibility."
 msgstr "При использовании пользовательского файла BIOS включает отображение его имени в OSD. Также определяет, показывать ли логотип BIOS при запуске или выборе «Сброс». Внимание: включение логотипа может снизить совместимость с играми."
@@ -441,17 +437,9 @@ msgctxt "#30138"
 msgid "When enabled, games that run in high resolution video modes (480i, 512i) will produced interlaced video output. While this displays correctly on CRT televisions, it will produce artifacts on modern displays. When disabled, all video is output in progressive format. Note: there are games that will glitch is this is off."
 msgstr "Если включено, игры, работающие в видеорежимах высокого разрешения (480i, 512i), будут выдавать чересстрочный видеовыход. Хотя это корректно отображается на ЭЛТ-телевизорах, на современных дисплеях это вызовет артефакты. Если отключено, всё видео выводится в прогрессивном формате. Примечание: есть игры, которые будут сбоить, если это отключено."
 
-msgctxt "#30139"
-msgid "Render games that do not already run in high resolution video modes (480i, 512i) at twice the native internal resolution. Improves the fidelity of 3D models at the expense of increased performance requirements. 2D elements are generally unaffected by this setting."
-msgstr "Отрисовывать игры, которые ещё не работают в видеорежимах высокого разрешения (480i, 512i), с удвоенным нативным внутренним разрешением. Повышает точность 3D-моделей за счёт повышенных требований к производительности. 2D-элементы, как правило, не затрагиваются этой настройкой."
-
 msgctxt "#30140"
 msgid "('Enhanced Resolution' Hack) Improves performance but reduces compatibility and may cause rendering errors."
 msgstr "(Хак «Улучшенное разрешение») Повышает производительность, но снижает совместимость и может вызвать ошибки отрисовки."
-
-msgctxt "#30141"
-msgid "('Enhanced Resolution' Hack) Solves some texturing issues in some games in Enhanced Resolution mode. May cause a small performance hit."
-msgstr "(Хак «Улучшенное разрешение») Решает некоторые проблемы с текстурами в некоторых играх в режиме улучшенного разрешения. Может вызвать небольшое снижение производительности."
 
 msgctxt "#30142"
 msgid "GPU Plugin (Advanced)"
@@ -1109,10 +1097,6 @@ msgctxt "#30306"
 msgid "Enh. Res. Speed Hack"
 msgstr "Ускорение при повышенном разрешении"
 
-msgctxt "#30307"
-msgid "Enh. Res. Texture Fixup"
-msgstr "Коррекция текстур при повышенном разрешении"
-
 msgctxt "#30308"
 msgid "Odd/Even Bit Hack"
 msgstr "Хак чётности/нечётности"
@@ -1184,6 +1168,22 @@ msgstr "Предполагать, что регистры GTE не нужны"
 msgctxt "#30325"
 msgid "Disable GTE Flags"
 msgstr "Отключить флаги GTE"
+
+#~ msgctxt "#30095"
+#~ msgid "Specify which BIOS to use. 'Auto' will attempt to load a real bios file from the frontend 'system' directory, falling back to high level emulation if unavailable. 'HLE' forces high level BIOS emulation. It is recommended to use an official bios file for better compatibility."
+#~ msgstr "Укажите, какой BIOS использовать. «Авто» попытается загрузить реальный файл BIOS из каталога «system» фронтенда, переходя к высокоуровневой эмуляции, если он недоступен. «HLE» принудительно включает высокоуровневую эмуляцию BIOS. Для лучшей совместимости рекомендуется использовать официальный файл BIOS."
+
+#~ msgctxt "#30139"
+#~ msgid "Render games that do not already run in high resolution video modes (480i, 512i) at twice the native internal resolution. Improves the fidelity of 3D models at the expense of increased performance requirements. 2D elements are generally unaffected by this setting."
+#~ msgstr "Отрисовывать игры, которые ещё не работают в видеорежимах высокого разрешения (480i, 512i), с удвоенным нативным внутренним разрешением. Повышает точность 3D-моделей за счёт повышенных требований к производительности. 2D-элементы, как правило, не затрагиваются этой настройкой."
+
+#~ msgctxt "#30141"
+#~ msgid "('Enhanced Resolution' Hack) Solves some texturing issues in some games in Enhanced Resolution mode. May cause a small performance hit."
+#~ msgstr "(Хак «Улучшенное разрешение») Решает некоторые проблемы с текстурами в некоторых играх в режиме улучшенного разрешения. Может вызвать небольшое снижение производительности."
+
+#~ msgctxt "#30307"
+#~ msgid "Enh. Res. Texture Fixup"
+#~ msgstr "Коррекция текстур при повышенном разрешении"
 
 #~ msgctxt "#30015"
 #~ msgid "(GPU) Show Interlaced Video"
