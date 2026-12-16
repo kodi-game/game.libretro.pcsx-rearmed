@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.pcsx-rearmed\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-15 11:52+0000\n"
+"PO-Revision-Date: 2026-12-16 16:58+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-pcsx-rearmed/es_es/>\n"
 "Language: es_es\n"
@@ -23,7 +23,7 @@ msgstr "Sony - PlayStation (PCSX ReARMed)"
 
 msgctxt "Addon Description"
 msgid "PCSX ReARMed is another PCSX fork based on the PCSX-Reloaded project, which itself contains code from PCSX, PCSX-df and PCSX-Revolution.[CR][CR]This version features a MIPS-to-ARM recompiler, NEON GTE code and more performance improvements."
-msgstr "PCSX ReARMed es otra bifurcación de PCSX basado en el proyecto PCSX-Reloaded, que a su vez contiene código de PCSX, PCSX-df y PCSX-Revolution[CR][CR]Esta versión incluye un recompilador de MIPS a ARM, código NEON GTE y más mejoras de rendimiento."
+msgstr "PCSX ReARMed es otra bifurcación de PCSX basada en el proyecto PCSX-Reloaded, que a su vez contiene código de PCSX, PCSX-df y PCSX-Revolution.[CR][CR]Esta versión incluye un recompilador de MIPS a ARM, código NEON GTE y más mejoras de rendimiento."
 
 msgctxt "#30001"
 msgid "Region"
@@ -119,7 +119,7 @@ msgstr "Emulación de Caché de Instrucciones"
 
 msgctxt "#30045"
 msgid "Disable Automatic Compatibility Hacks"
-msgstr "Desactivar Trucos de Compatibilidad Automáticos"
+msgstr "Desactivar Hacks de Compatibilidad Automáticos"
 
 msgctxt "#30050"
 msgid "(GPU) Screen centering"
@@ -127,7 +127,7 @@ msgstr "(GPU) Centrado de pantalla"
 
 msgctxt "#30054"
 msgid "Threaded SPU"
-msgstr "SPU Enlazado"
+msgstr "SPU en Hilo Propio"
 
 msgctxt "#30055"
 msgid "DualShock Analog Mode Toggle Key Combo"
@@ -203,7 +203,7 @@ msgstr "(GPU) Ajuste manual de altura"
 
 msgctxt "#30079"
 msgid "Hi-Res Downscaling"
-msgstr "Reducción de escalado Alta-Resolución"
+msgstr "Reducción de Escala de Alta Resolución"
 
 msgctxt "#30080"
 msgid "Show BIOS Name/Boot Logo"
@@ -211,7 +211,7 @@ msgstr "Mostrar Nombre BIOS/Logo de Arranque"
 
 msgctxt "#30081"
 msgid "Framebuffer readout"
-msgstr "Prelectura de framebuffer"
+msgstr "Lectura del framebuffer"
 
 msgctxt "#30082"
 msgid "Memory Card 1 Type (Restart)"
@@ -227,871 +227,871 @@ msgstr "Mostrar Notificaciones Informativas"
 
 msgctxt "#30085"
 msgid "Show Advanced P.E.Op.S. GPU Settings"
-msgstr ""
+msgstr "Mostrar Ajustes Avanzados de la GPU P.E.Op.S."
 
 msgctxt "#30086"
 msgid "Show low-level configuration options for the P.E.Op.S. GPU plugin. Quick Menu may need to be toggled for this setting to take effect."
-msgstr ""
+msgstr "Muestra las opciones de configuración de bajo nivel del plugin de GPU P.E.Op.S. Puede ser necesario abrir y cerrar el Menú Rápido para que este ajuste surta efecto."
 
 msgctxt "#30087"
 msgid "Show Advanced UNAI GPU Settings"
-msgstr ""
+msgstr "Mostrar Ajustes Avanzados de la GPU UNAI"
 
 msgctxt "#30088"
 msgid "Show low-level configuration options for the UNAI GPU plugin. Quick Menu may need to be toggled for this setting to take effect."
-msgstr ""
+msgstr "Muestra las opciones de configuración de bajo nivel del plugin de GPU UNAI. Puede ser necesario abrir y cerrar el Menú Rápido para que este ajuste surta efecto."
 
 msgctxt "#30089"
 msgid "Show Input Settings"
-msgstr ""
+msgstr "Mostrar Ajustes de Entrada"
 
 msgctxt "#30090"
 msgid "Show configuration options for all input devices: analog response, Multitaps, light guns, etc. Quick Menu may need to be toggled for this setting to take effect."
-msgstr ""
+msgstr "Muestra las opciones de configuración de todos los dispositivos de entrada: respuesta analógica, Multitaps, pistolas de luz, etc. Puede ser necesario abrir y cerrar el Menú Rápido para que este ajuste surta efecto."
 
 msgctxt "#30091"
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 msgctxt "#30092"
 msgid "Configure base hardware parameters: region, BIOS selection, memory cards, etc."
-msgstr ""
+msgstr "Configura los parámetros básicos del hardware: región, selección de BIOS, memory cards, etc."
 
 msgctxt "#30093"
 msgid "Specify which region the system is from. 'NTSC' is 60 Hz while 'PAL' is 50 Hz. 'Auto' will detect the region of the currently loaded content. Games may run faster or slower than normal if the incorrect region is selected."
-msgstr ""
+msgstr "Indica de qué región es el sistema. 'NTSC' es 60 Hz y 'PAL' es 50 Hz. 'Automático' detecta la región del contenido cargado actualmente. Los juegos pueden ir más rápido o más lento de lo normal si se selecciona una región incorrecta."
 
 msgctxt "#30094"
 msgid "Auto"
-msgstr ""
+msgstr "Automático"
 
 msgctxt "#30096"
 msgid "When using a custom BIOS file, enables the display of its file name in the OSD. Also specifies whether to show the BIOS logo when starting or selecting Reset. Warning: Enabling the logo may reduce game compatibility."
-msgstr ""
+msgstr "Al usar un archivo de BIOS personalizado, muestra su nombre de archivo en el OSD. También indica si se muestra el logo de la BIOS al iniciar o al seleccionar Reiniciar. Advertencia: Activar el logo puede reducir la compatibilidad con los juegos."
 
 msgctxt "#30097"
 msgid "ON, w/o PCSXtm"
-msgstr ""
+msgstr "ENCENDIDO, sin PCSXtm"
 
 msgctxt "#30098"
 msgid "How to emulate the memory card in slot 1. 'Libretro' passes the card data to the frontend (usually saved as .srm). 'Game Code' saves it to a file named based on the serial, such as SCUS-00001_1.mcd, for compatibility with some other emulators."
-msgstr ""
+msgstr "Cómo se emula la memory card de la ranura 1. 'Libretro' pasa los datos de la tarjeta al frontend (normalmente se guardan como .srm). 'Código del Juego' la guarda en un archivo con un nombre basado en el número de serie, como SCUS-00001_1.mcd, para la compatibilidad con algunos otros emuladores."
 
 msgctxt "#30099"
 msgid "Libretro (Default)"
-msgstr ""
+msgstr "Libretro (Por defecto)"
 
 msgctxt "#30100"
 msgid "Game Code (Serial)"
-msgstr ""
+msgstr "Código del Juego (Serial)"
 
 msgctxt "#30101"
 msgid "Shared Between All Games"
-msgstr ""
+msgstr "Compartida Entre Todos los Juegos"
 
 msgctxt "#30102"
 msgid "No Memory Card"
-msgstr ""
+msgstr "Sin Memory Card"
 
 msgctxt "#30103"
 msgid "Same as above, but card in slot 2."
-msgstr ""
+msgstr "Igual que la anterior, pero para la tarjeta de la ranura 2."
 
 msgctxt "#30104"
 msgid "Reads the specified amount of sectors ahead of time to try to avoid later stalls. Affects both physical CD-ROM and CD images. 333000 will try to read the complete disk (requires an additional 750MB of RAM)."
-msgstr ""
+msgstr "Lee por adelantado la cantidad de sectores indicada para intentar evitar paradas posteriores. Afecta tanto a CD-ROM físicos como a imágenes de CD. 333000 intentará leer el disco completo (requiere 750MB adicionales de RAM)."
 
 msgctxt "#30105"
 msgid "Dynamically recompile PSX CPU instructions to native instructions. Much faster than using an interpreter, but may be less accurate on some platforms."
-msgstr ""
+msgstr "Recompila de forma dinámica las instrucciones de la CPU de PSX a instrucciones nativas. Mucho más rápido que usar un intérprete, pero puede ser menos preciso en algunas plataformas."
 
 msgctxt "#30106"
 msgid "Run the dynarec on another thread."
-msgstr ""
+msgstr "Ejecuta el dynarec en otro hilo."
 
 msgctxt "#30107"
 msgid "Overclock or under-clock the PSX CPU. Should be much less than 100 (something like 57) due to some real hardware slowdowns not being emulated. Usually should be left at 'Auto', else glitches or hangs are likely."
-msgstr ""
+msgstr "Aumenta o reduce la velocidad de la CPU de PSX. Debería ser mucho menor que 100 (algo como 57) debido a que no se emulan algunas ralentizaciones del hardware real. Normalmente se recomienda dejarlo en 'Automático', ya que de lo contrario es probable que aparezcan fallos o cuelgues."
 
 msgctxt "#30108"
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 msgctxt "#30109"
 msgid "Configure base display parameters."
-msgstr ""
+msgstr "Configura los parámetros básicos de la pantalla."
 
 msgctxt "#30110"
 msgid "Enable emulation of the dithering technique used by the PSX to smooth out color banding artifacts. \"Force\" enables it even if the game turns it off. Increases performance requirements."
-msgstr ""
+msgstr "Activa la emulación de la técnica de difuminado usada por la PSX para suavizar los defectos de bandas de color. \"Forzar\" la activa aunque el juego la desactive. Aumenta los requisitos de rendimiento."
 
 msgctxt "#30111"
 msgid "Force"
-msgstr ""
+msgstr "Forzar"
 
 msgctxt "#30112"
 msgid "When enabled, runs GPU commands in a secondary thread. 'Auto' enables it if at least 2 CPU cores are detected."
-msgstr ""
+msgstr "Si está activado, ejecuta los comandos de la GPU en un hilo secundario. 'Automático' lo activa si se detectan al menos 2 núcleos de CPU."
 
 msgctxt "#30113"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Auto (Threshold)' utilises the 'Frameskip Threshold (%)' setting. 'Fixed Interval' utilises the 'Frameskip Interval' setting."
-msgstr ""
+msgstr "Omite fotogramas para evitar el vaciado del búfer de audio (chasquidos). Mejora el rendimiento a costa de la fluidez visual. 'Automático' omite fotogramas cuando lo aconseja el frontend. 'Automático (Umbral)' usa el ajuste 'Umbral de Salto de Fotogramas (%)'. 'Intervalo Fijo' usa el ajuste 'Intervalo de Salto de Fotogramas'."
 
 msgctxt "#30114"
 msgid "Auto (Threshold)"
-msgstr ""
+msgstr "Automático (Umbral)"
 
 msgctxt "#30115"
 msgid "Fixed Interval"
-msgstr ""
+msgstr "Intervalo Fijo"
 
 msgctxt "#30116"
 msgid "When 'Frameskip' is set to 'Auto (Threshold)', specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
-msgstr ""
+msgstr "Cuando 'Salto de Fotogramas' está configurado como 'Automático (Umbral)', indica el umbral de ocupación del búfer de audio (en porcentaje) por debajo del cual se omiten fotogramas. Los valores más altos reducen el riesgo de chasquidos al descartar fotogramas con más frecuencia."
 
 msgctxt "#30117"
 msgid "Specify the maximum number of frames that can be skipped before a new frame is rendered."
-msgstr ""
+msgstr "Indica el número máximo de fotogramas que se pueden omitir antes de renderizar un fotograma nuevo."
 
 msgctxt "#30118"
 msgid "Show the internal frame rate at which the emulated system is rendering content. Note: Requires on-screen notifications to be enabled in the libretro frontend."
-msgstr ""
+msgstr "Muestra la velocidad de fotogramas interna a la que el sistema emulado renderiza el contenido. Nota: Requiere que las notificaciones en pantalla estén activadas en el frontend de libretro."
 
 msgctxt "#30119"
 msgid "Shows things like unsafe hack options that are enabled and the BIOS name that is booting."
-msgstr ""
+msgstr "Muestra cosas como las opciones de hacks no seguras que están activadas y el nombre de la BIOS que arranca."
 
 msgctxt "#30120"
 msgid "Instead of the exact 50 or 60 (maximum) fps for PAL/NTSC the real console runs closer to something like 49.75 and 59.81fps (varies slightly between hw versions). PCSX-ReARMed uses the former \"round\" framerates to better match modern displays, however that may cause audio/video desync in games like DDR and Spyro 2 (intro). With this option you can try to use fractional framerates."
-msgstr ""
+msgstr "En lugar de los 50 o 60 fps (máximo) exactos de PAL/NTSC, la consola real funciona más cerca de 49.75 y 59.81fps (varía ligeramente entre versiones de hw). PCSX-ReARMed usa las primeras velocidades \"redondas\" para adaptarse mejor a las pantallas modernas, pero eso puede provocar desincronización de audio/vídeo en juegos como DDR y Spyro 2 (intro). Con esta opción se puede probar a usar velocidades de fotogramas fraccionadas."
 
 msgctxt "#30121"
 msgid "Some games make changes to the framebuffer while it's being sent to the display, which is currently not emulated. However this option allows to choose if the emulator takes the video frame before the emulated PSX active display period ('Early') or after ('Late'). Normally this should be left at 'Auto'."
-msgstr ""
+msgstr "Algunos juegos modifican el framebuffer mientras se envía a la pantalla, algo que actualmente no se emula. Sin embargo, esta opción permite elegir si el emulador toma el fotograma de vídeo antes del periodo de visualización activa de la PSX emulada ('Temprano') o después ('Tardío'). Normalmente se recomienda dejarlo en 'Automático'."
 
 msgctxt "#30122"
 msgid "Early"
-msgstr ""
+msgstr "Temprano"
 
 msgctxt "#30123"
 msgid "Late"
-msgstr ""
+msgstr "Tardío"
 
 msgctxt "#30124"
 msgid "Improves color depth for true color modes (most FMVs and occasional title screens). Causes higher CPU usage due to double memory bandwidth requirement, even in 15bpp modes. Takes effect on game reload only (libretro limitation)."
-msgstr ""
+msgstr "Mejora la profundidad de color en los modos de color verdadero (la mayoría de FMV y algunas pantallas de título). Provoca un mayor uso de CPU por el doble requisito de ancho de banda de memoria, incluso en modos de 15bpp. Solo surte efecto al recargar el juego (limitación de libretro)."
 
 msgctxt "#30125"
 msgid "When enabled, games that run in high resolution video modes (480i, 512i) will be downscaled to 320x240 by skipping lines and/or columns. May be useful on some devices with native 240p display resolutions that lack efficient hardware scaling."
-msgstr ""
+msgstr "Si está activado, los juegos que funcionan en modos de vídeo de alta resolución (480i, 512i) se reducen a 320x240 omitiendo líneas y/o columnas. Puede ser útil en algunos dispositivos con resoluciones nativas de 240p que carecen de un escalado por hardware eficiente."
 
 msgctxt "#30126"
 msgid "Slower but more accurate GPU linked list processing. Needed by only a few games like Vampire Hunter D. Should be autodetected in most cases."
-msgstr ""
+msgstr "Procesado de la lista enlazada de la GPU más lento pero más preciso. Solo lo necesitan unos pocos juegos como Vampire Hunter D. En la mayoría de casos debería detectarse automáticamente."
 
 msgctxt "#30127"
 msgid "The PSX can display graphics way into the horizontal borders, even if most screens would crop it. This option tries to display all such graphics. Note that this may result in unusual resolutions that your device might not handle well. The 'Hack' option is intended for the widescreen hacks."
-msgstr ""
+msgstr "La PSX puede mostrar gráficos hasta bien dentro de los bordes horizontales, aunque la mayoría de pantallas los recortarían. Esta opción intenta mostrar todos esos gráficos. Hay que tener en cuenta que esto puede dar lugar a resoluciones inusuales que el dispositivo podría no gestionar bien. La opción 'Hack' está pensada para los hacks de pantalla panorámica."
 
 msgctxt "#30128"
 msgid "Hack"
-msgstr ""
+msgstr "Hack"
 
 msgctxt "#30129"
 msgid "The PSX has a feature allowing it to shift the image position on screen. Some (mostly PAL) games used this feature in a strange way making the image miscentered and causing uneven borders to appear. With 'Auto' the emulator tries to correct this miscentering automatically. 'Game-controlled' uses the settings supplied by the game. 'Manual' allows to override those values with the settings below."
-msgstr ""
+msgstr "La PSX tiene una función que le permite desplazar la posición de la imagen en pantalla. Algunos juegos (sobre todo PAL) usaban esta función de forma extraña, lo que descentraba la imagen y hacía aparecer bordes desiguales. Con 'Automático' el emulador intenta corregir este descentrado automáticamente. 'Controlado por el juego' usa los ajustes proporcionados por el juego. 'Manual' permite anular esos valores con los ajustes de abajo."
 
 msgctxt "#30130"
 msgid "Game-controlled"
-msgstr ""
+msgstr "Controlado por el juego"
 
 msgctxt "#30131"
 msgid "Borderless"
-msgstr ""
+msgstr "Sin bordes"
 
 msgctxt "#30132"
 msgid "Manual"
-msgstr ""
+msgstr "Manual"
 
 msgctxt "#30133"
 msgid "X offset of the frame buffer. Only effective when 'Screen centering' is set to 'Manual'."
-msgstr ""
+msgstr "Desplazamiento X del framebuffer. Solo tiene efecto cuando 'Centrado de pantalla' está configurado como 'Manual'."
 
 msgctxt "#30134"
 msgid "Y offset of the frame buffer. Only effective when 'Screen centering' is set to 'Manual'."
-msgstr ""
+msgstr "Desplazamiento Y del framebuffer. Solo tiene efecto cuando 'Centrado de pantalla' está configurado como 'Manual'."
 
 msgctxt "#30135"
 msgid "Height adjustment. Only effective when 'Screen centering' is set to 'Manual'."
-msgstr ""
+msgstr "Ajuste de altura. Solo tiene efecto cuando 'Centrado de pantalla' está configurado como 'Manual'."
 
 msgctxt "#30136"
 msgid "GPU Plugin"
-msgstr ""
+msgstr "Plugin de GPU"
 
 msgctxt "#30137"
 msgid "Configure low-level settings of the NEON GPU plugin."
-msgstr ""
+msgstr "Configura los ajustes de bajo nivel del plugin de GPU NEON."
 
 msgctxt "#30138"
 msgid "When enabled, games that run in high resolution video modes (480i, 512i) will produced interlaced video output. While this displays correctly on CRT televisions, it will produce artifacts on modern displays. When disabled, all video is output in progressive format. Note: there are games that will glitch is this is off."
-msgstr ""
+msgstr "Si está activado, los juegos que funcionan en modos de vídeo de alta resolución (480i, 512i) producen una salida de vídeo entrelazada. Aunque se ve correctamente en televisores CRT, produce defectos en pantallas modernas. Si está desactivado, todo el vídeo se emite en formato progresivo. Nota: hay juegos que fallan si esta opción está apagada."
 
 msgctxt "#30140"
 msgid "('Enhanced Resolution' Hack) Improves performance but reduces compatibility and may cause rendering errors."
-msgstr ""
+msgstr "(Hack 'Resolución Mejorada') Mejora el rendimiento, pero reduce la compatibilidad y puede provocar errores de renderizado."
 
 msgctxt "#30142"
 msgid "GPU Plugin (Advanced)"
-msgstr ""
+msgstr "Plugin de GPU (Avanzado)"
 
 msgctxt "#30143"
 msgid "Configure low-level settings of the P.E.Op.S. GPU plugin."
-msgstr ""
+msgstr "Configura los ajustes de bajo nivel del plugin de GPU P.E.Op.S."
 
 msgctxt "#30144"
 msgid "A hack fix used to correct lock-ups that may occur in games such as Chrono Cross. Disable unless required."
-msgstr ""
+msgstr "Un hack usado para corregir los bloqueos que pueden producirse en juegos como Chrono Cross. Se recomienda desactivarlo salvo que sea necesario."
 
 msgctxt "#30145"
 msgid "Intended for use only with Capcom 2D fighting games. Enlarges the display area at the right side of the screen to show all background elements without cut-off. May cause rendering errors."
-msgstr ""
+msgstr "Pensado solo para los juegos de lucha 2D de Capcom. Amplía el área de visualización del lado derecho de la pantalla para mostrar todos los elementos del fondo sin cortes. Puede provocar errores de renderizado."
 
 msgctxt "#30146"
 msgid "A hack fix used to repair black screens in Lunar Silver Star Story Complete when entering a house or a menu. Disable unless required."
-msgstr ""
+msgstr "Un hack usado para reparar las pantallas negras de Lunar Silver Star Story Complete al entrar en una casa o en un menú. Se recomienda desactivarlo salvo que sea necesario."
 
 msgctxt "#30147"
 msgid "Legacy compatibility mode. May improve games that fail to run correctly on newer GPU hardware. Disable unless required."
-msgstr ""
+msgstr "Modo de compatibilidad heredado. Puede mejorar juegos que no funcionan correctamente en hardware de GPU más reciente. Se recomienda desactivarlo salvo que sea necesario."
 
 msgctxt "#30148"
 msgid "A partial fix to prevent text box flickering in Dragon Warrior VII. May also improve Pandemonium 2. Disable unless required."
-msgstr ""
+msgstr "Una corrección parcial para evitar el parpadeo de los cuadros de texto en Dragon Warrior VII. También puede mejorar Pandemonium 2. Se recomienda desactivarlo salvo que sea necesario."
 
 msgctxt "#30149"
 msgid "A hack fix used to correct rendering errors in Star Wars: Dark Forces. Disable unless required."
-msgstr ""
+msgstr "Un hack usado para corregir errores de renderizado en Star Wars: Dark Forces. Se recomienda desactivarlo salvo que sea necesario."
 
 msgctxt "#30150"
 msgid "Corrects graphical distortions that may occur when games utilize Gouraud Shading, at the expense of reduced texture quality. Disable unless required."
-msgstr ""
+msgstr "Corrige las distorsiones gráficas que pueden producirse cuando los juegos usan Gouraud Shading, a costa de una menor calidad de textura. Se recomienda desactivarlo salvo que sea necesario."
 
 msgctxt "#30151"
 msgid "Emulate the 'GPU is busy' (drawing primitives) status flag of the original hardware instead of assuming the GPU is always ready for commands. May improve compatibility at the expense of reduced performance. Disable unless required."
-msgstr ""
+msgstr "Emula el indicador de estado 'GPU Ocupada' (dibujando primitivas) del hardware original en lugar de suponer que la GPU siempre está lista para recibir comandos. Puede mejorar la compatibilidad a costa de reducir el rendimiento. Se recomienda desactivarlo salvo que sea necesario."
 
 msgctxt "#30152"
 msgid "Configure low-level settings of the UNAI GPU plugin."
-msgstr ""
+msgstr "Configura los ajustes de bajo nivel del plugin de GPU UNAI."
 
 msgctxt "#30153"
 msgid "This enables faster, but less accurate code."
-msgstr ""
+msgstr "Activa un código más rápido, pero menos preciso."
 
 msgctxt "#30154"
 msgid "Enable alpha-based (and additive) texture blending. Required for various rendering effects, including transparency (e.g. water, shadows). Can be disabled to improve performance at the expense of severe display errors/inaccuracies."
-msgstr ""
+msgstr "Activa la mezcla de texturas basada en alfa (y aditiva). Necesaria para diversos efectos de renderizado, incluida la transparencia (p. ej. agua, sombras). Se puede desactivar para mejorar el rendimiento a costa de errores/imprecisiones graves en la imagen."
 
 msgctxt "#30155"
 msgid "Skips every second scanline. Can be enabled to improve performance at the expense of display inaccuracies (artifacts etc.)."
-msgstr ""
+msgstr "Omite una de cada dos líneas de barrido. Se puede activar para mejorar el rendimiento a costa de imprecisiones en la imagen (defectos, etc.)."
 
 msgctxt "#30156"
 msgid "Enable simulated lighting effects (via vertex coloring combined with texture mapping). Required by almost all 3D games. Can be disabled to improve performance at the expense of severe display errors/inaccuracies (missing shadows, flat textures, etc.)."
-msgstr ""
+msgstr "Activa los efectos de iluminación simulados (mediante el coloreado de vértices combinado con el mapeado de texturas). Necesario en casi todos los juegos 3D. Se puede desactivar para mejorar el rendimiento a costa de errores/imprecisiones graves en la imagen (sombras ausentes, texturas planas, etc.)."
 
 msgctxt "#30157"
 msgid "Improves performance when 'Lighting Effects' are enabled, but may cause moderate/severe rendering errors."
-msgstr ""
+msgstr "Mejora el rendimiento cuando 'Efectos de Iluminación' está activado, pero puede provocar errores de renderizado moderados/graves."
 
 msgctxt "#30158"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30159"
 msgid "Configure sound emulation: reverb, interpolation, CD audio decoding."
-msgstr ""
+msgstr "Configura la emulación del sonido: reverberación, interpolación, decodificación del audio de CD."
 
 msgctxt "#30160"
 msgid "Enable emulation of the reverb feature provided by the PSX SPU. Can be disabled to improve performance at the expense of reduced audio quality/authenticity."
-msgstr ""
+msgstr "Activa la emulación de la función de reverberación de la SPU de PSX. Se puede desactivar para mejorar el rendimiento a costa de una menor calidad/autenticidad del audio."
 
 msgctxt "#30161"
 msgid "Enable emulation of the in-built audio interpolation provided by the PSX SPU. 'Gaussian' sounds closest to original hardware. 'Simple' improves performance but reduces quality. 'Cubic' has the highest performance requirements but produces increased clarity. Can be disabled entirely for maximum performance, at the expense of greatly reduced audio quality."
-msgstr ""
+msgstr "Activa la emulación de la interpolación de audio integrada de la SPU de PSX. 'Gaussiana' es la que suena más parecida al hardware original. 'Simple' mejora el rendimiento, pero reduce la calidad. 'Cúbica' tiene los requisitos de rendimiento más altos, pero produce mayor claridad. Se puede desactivar por completo para obtener el máximo rendimiento, a costa de una calidad de audio mucho menor."
 
 msgctxt "#30162"
 msgid "Simple"
-msgstr ""
+msgstr "Simple"
 
 msgctxt "#30163"
 msgid "Gaussian"
-msgstr ""
+msgstr "Gaussiana"
 
 msgctxt "#30164"
 msgid "Cubic"
-msgstr ""
+msgstr "Cúbica"
 
 msgctxt "#30165"
 msgid "disabled"
-msgstr ""
+msgstr "desactivado"
 
 msgctxt "#30166"
 msgid "Enable playback of CD (CD-DA) audio tracks. Can be disabled to improve performance in games that include CD audio, at the expense of missing music."
-msgstr ""
+msgstr "Activa la reproducción de las pistas de audio de CD (CD-DA). Se puede desactivar para mejorar el rendimiento en juegos que incluyen audio de CD, a costa de perder la música."
 
 msgctxt "#30167"
 msgid "Enable playback of XA (eXtended Architecture ADPCM) audio tracks. Can be disabled to improve performance in games that include XA audio, at the expense of missing music."
-msgstr ""
+msgstr "Activa la reproducción de las pistas de audio XA (eXtended Architecture ADPCM). Se puede desactivar para mejorar el rendimiento en juegos que incluyen audio XA, a costa de perder la música."
 
 msgctxt "#30168"
 msgid "Emulates the PSX SPU on another CPU thread. May cause audio glitches in some games."
-msgstr ""
+msgstr "Emula la SPU de PSX en otro hilo de la CPU. Puede provocar fallos de audio en algunos juegos."
 
 msgctxt "#30169"
 msgid "Input"
-msgstr ""
+msgstr "Entrada"
 
 msgctxt "#30170"
 msgid "Configure input devices: analog response, haptic feedback, Multitaps, light guns, etc."
-msgstr ""
+msgstr "Configura los dispositivos de entrada: respuesta analógica, respuesta háptica, Multitaps, pistolas de luz, etc."
 
 msgctxt "#30171"
 msgid "Specify range limits for the left and right analog sticks when input device is set to 'analog' or 'dualshock'. 'Square' bounds improve input response when using controllers with highly circular ranges that are unable to fully saturate the X and Y axes at 45 degree deflections."
-msgstr ""
+msgstr "Indica los límites de rango de los sticks analógicos izquierdo y derecho cuando el dispositivo de entrada está configurado como 'analog' o 'dualshock'. Los límites 'Cuadrado' mejoran la respuesta de entrada al usar mandos con rangos muy circulares que no pueden saturar por completo los ejes X e Y con desviaciones de 45 grados."
 
 msgctxt "#30172"
 msgid "Circle"
-msgstr ""
+msgstr "Círculo"
 
 msgctxt "#30173"
 msgid "Square"
-msgstr ""
+msgstr "Cuadrado"
 
 msgctxt "#30174"
 msgid "Enable haptic feedback when using a rumble-equipped gamepad with input device set to 'dualshock'."
-msgstr ""
+msgstr "Activa la respuesta háptica al usar un mando con vibración con el dispositivo de entrada configurado como 'dualshock'."
 
 msgctxt "#30175"
 msgid "When the input device type is DualShock, this option allows the emulated DualShock to be toggled between DIGITAL and ANALOG mode like original hardware. You can select the button combination for this."
-msgstr ""
+msgstr "Cuando el tipo de dispositivo de entrada es DualShock, esta opción permite alternar el DualShock emulado entre los modos DIGITAL y ANALOG como el hardware original. Se puede seleccionar la combinación de botones para ello."
 
 msgctxt "#30176"
 msgid "L1 + R1 + Select"
-msgstr ""
+msgstr "L1 + R1 + Select"
 
 msgctxt "#30177"
 msgid "L1 + R1 + Start"
-msgstr ""
+msgstr "L1 + R1 + Start"
 
 msgctxt "#30178"
 msgid "L1 + R1 + L3"
-msgstr ""
+msgstr "L1 + R1 + L3"
 
 msgctxt "#30179"
 msgid "L1 + R1 + R3"
-msgstr ""
+msgstr "L1 + R1 + R3"
 
 msgctxt "#30180"
 msgid "L3 + R3"
-msgstr ""
+msgstr "L3 + R3"
 
 msgctxt "#30181"
 msgid "Connect a virtual PSX Multitap peripheral to either controller 'Port 1' or controller 'Port 2' for 5 player simultaneous input, or to both 'Ports 1 and 2' for 8 player input. Mutlitap usage requires compatible games."
-msgstr ""
+msgstr "Conecta un periférico Multitap virtual de PSX al 'Puerto 1' o al 'Puerto 2' de mando para la entrada simultánea de 5 jugadores, o a ambos 'Puertos 1 y 2' para la entrada de 8 jugadores. El uso del Multitap requiere juegos compatibles."
 
 msgctxt "#30182"
 msgid "Port 1"
-msgstr ""
+msgstr "Puerto 1"
 
 msgctxt "#30183"
 msgid "Port 2"
-msgstr ""
+msgstr "Puerto 2"
 
 msgctxt "#30184"
 msgid "Ports 1 and 2"
-msgstr ""
+msgstr "Puertos 1 y 2"
 
 msgctxt "#30185"
 msgid "Set the deadzone of the RetroPad left analog stick when simulating the 'twist' action of emulated neGcon Controllers. Used to eliminate drift/unwanted input."
-msgstr ""
+msgstr "Establece la zona muerta del stick analógico izquierdo del RetroPad al simular la acción de 'giro' de los mandos neGcon emulados. Se usa para eliminar la deriva/entradas no deseadas."
 
 msgctxt "#30186"
 msgid "0%"
-msgstr ""
+msgstr "0%"
 
 msgctxt "#30187"
 msgid "3%"
-msgstr ""
+msgstr "3%"
 
 msgctxt "#30188"
 msgid "5%"
-msgstr ""
+msgstr "5%"
 
 msgctxt "#30189"
 msgid "7%"
-msgstr ""
+msgstr "7%"
 
 msgctxt "#30190"
 msgid "10%"
-msgstr ""
+msgstr "10%"
 
 msgctxt "#30191"
 msgid "13%"
-msgstr ""
+msgstr "13%"
 
 msgctxt "#30192"
 msgid "15%"
-msgstr ""
+msgstr "15%"
 
 msgctxt "#30193"
 msgid "17%"
-msgstr ""
+msgstr "17%"
 
 msgctxt "#30194"
 msgid "20%"
-msgstr ""
+msgstr "20%"
 
 msgctxt "#30195"
 msgid "23%"
-msgstr ""
+msgstr "23%"
 
 msgctxt "#30196"
 msgid "25%"
-msgstr ""
+msgstr "25%"
 
 msgctxt "#30197"
 msgid "27%"
-msgstr ""
+msgstr "27%"
 
 msgctxt "#30198"
 msgid "30%"
-msgstr ""
+msgstr "30%"
 
 msgctxt "#30199"
 msgid "Specify the analog response when using a RetroPad left analog stick to simulate the 'twist' action of emulated neGcon Controllers."
-msgstr ""
+msgstr "Indica la respuesta analógica al usar el stick analógico izquierdo de un RetroPad para simular la acción de 'giro' de los mandos neGcon emulados."
 
 msgctxt "#30200"
 msgid "Linear"
-msgstr ""
+msgstr "Lineal"
 
 msgctxt "#30201"
 msgid "Quadratic"
-msgstr ""
+msgstr "Cuadrática"
 
 msgctxt "#30202"
 msgid "Adjust responsiveness of emulated 'mouse' input devices."
-msgstr ""
+msgstr "Ajusta la respuesta de los dispositivos de entrada 'ratón' emulados."
 
 msgctxt "#30203"
 msgid "Toggle player 1's crosshair for the Guncon or Konami Gun. Only works if RGB32 output is off (video options)."
-msgstr ""
+msgstr "Activa o desactiva el punto de mira del jugador 1 para la Guncon o la Konami Gun. Solo funciona si la salida RGB32 está apagada (opciones de vídeo)."
 
 msgctxt "#30204"
 msgid "Toggle player 2's crosshair for the Guncon or Konami Gun. Only works if RGB32 output is off (video options)."
-msgstr ""
+msgstr "Activa o desactiva el punto de mira del jugador 2 para la Guncon o la Konami Gun. Solo funciona si la salida RGB32 está apagada (opciones de vídeo)."
 
 msgctxt "#30205"
 msgid "Apply an X axis offset to light gun input when emulating a Konami Gun (Hyper Blaster / Justifier) device. Can be used to correct aiming misalignments."
-msgstr ""
+msgstr "Aplica un desplazamiento en el eje X a la entrada de la pistola de luz al emular un dispositivo Konami Gun (Hyper Blaster / Justifier). Se puede usar para corregir desajustes de puntería."
 
 msgctxt "#30206"
 msgid "Apply a Y axis offset to light gun input when emulating a Konami Gun (Hyper Blaster / Justifier) device. Can be used to correct aiming misalignments."
-msgstr ""
+msgstr "Aplica un desplazamiento en el eje Y a la entrada de la pistola de luz al emular un dispositivo Konami Gun (Hyper Blaster / Justifier). Se puede usar para corregir desajustes de puntería."
 
 msgctxt "#30207"
 msgid "Apply an X axis offset to light gun input when emulating a Guncon device. Can be used to correct aiming misalignments."
-msgstr ""
+msgstr "Aplica un desplazamiento en el eje X a la entrada de la pistola de luz al emular un dispositivo Guncon. Se puede usar para corregir desajustes de puntería."
 
 msgctxt "#30208"
 msgid "Apply a Y axis offset to light gun input when emulating a Guncon device. Can be used to correct aiming misalignments."
-msgstr ""
+msgstr "Aplica un desplazamiento en el eje Y a la entrada de la pistola de luz al emular un dispositivo Guncon. Se puede usar para corregir desajustes de puntería."
 
 msgctxt "#30209"
 msgid "Adjust relative magnitude of horizontal light gun motion when emulating a Guncon device. Can be used to correct aiming misalignments."
-msgstr ""
+msgstr "Ajusta la magnitud relativa del movimiento horizontal de la pistola de luz al emular un dispositivo Guncon. Se puede usar para corregir desajustes de puntería."
 
 msgctxt "#30210"
 msgid "Adjust relative magnitude of vertical light gun motion when emulating a Guncon device. Can be used to correct aiming misalignments."
-msgstr ""
+msgstr "Ajusta la magnitud relativa del movimiento vertical de la pistola de luz al emular un dispositivo Guncon. Se puede usar para corregir desajustes de puntería."
 
 msgctxt "#30211"
 msgid "Compatibility Fixes"
-msgstr ""
+msgstr "Correcciones de Compatibilidad"
 
 msgctxt "#30212"
 msgid "Configure settings/workarounds required for correct operation of specific games."
-msgstr ""
+msgstr "Configura los ajustes/soluciones necesarios para el correcto funcionamiento de juegos concretos."
 
 msgctxt "#30213"
 msgid "Enable emulation of the PSX CPU instruction cache. Improves accuracy at the expense of increased performance overheads. Required for Formula One 2001, Formula One Arcade and Formula One 99. [Interpreter only; partial on lightrec and ARM dynarecs]"
-msgstr ""
+msgstr "Activa la emulación de la caché de instrucciones de la CPU de PSX. Mejora la precisión a costa de una mayor carga de rendimiento. Necesario para Formula One 2001, Formula One Arcade y Formula One 99. [Solo intérprete; parcial en los dynarecs lightrec y ARM]"
 
 msgctxt "#30214"
 msgid "Enable emulation of some almost never used PSX's debug features. This causes a performance hit, is not useful for games and is intended for PSX homebrew and romhack developers only. Only enable if you know what you are doing. [Interpreter only]"
-msgstr ""
+msgstr "Activa la emulación de algunas funciones de depuración de la PSX que casi nunca se usan. Esto reduce el rendimiento, no es útil para los juegos y está pensado solo para desarrolladores de homebrew y romhacks de PSX. Activar solo si se sabe lo que se está haciendo. [Solo intérprete]"
 
 msgctxt "#30215"
 msgid "By default, PCSX-ReARMed will apply auxiliary compatibility hacks automatically, based on the currently loaded content. This behaviour is required for correct operation, but may be disabled if desired."
-msgstr ""
+msgstr "Por defecto, PCSX-ReARMed aplica automáticamente hacks de compatibilidad auxiliares según el contenido cargado actualmente. Este comportamiento es necesario para un funcionamiento correcto, pero se puede desactivar si se desea."
 
 msgctxt "#30216"
 msgid "Speed Hacks (Advanced)"
-msgstr ""
+msgstr "Hacks de Velocidad (Avanzado)"
 
 msgctxt "#30217"
 msgid "Configure hacks that may improve performance at the expense of decreased accuracy/stability."
-msgstr ""
+msgstr "Configura hacks que pueden mejorar el rendimiento a costa de una menor precisión/estabilidad."
 
 msgctxt "#30218"
 msgid "This makes the emulated CD-ROM extremely fast and can reduce loading times in some cases. Warning: many games were not programmed to handle such a speed. The game (or even the emulator) MAY CRASH at ANY TIME if this is enabled."
-msgstr ""
+msgstr "Hace que el CD-ROM emulado sea extremadamente rápido y puede reducir los tiempos de carga en algunos casos. Advertencia: muchos juegos no se programaron para gestionar esa velocidad. El juego (o incluso el emulador) PUEDE BLOQUEARSE en CUALQUIER MOMENTO si esta opción está activada."
 
 msgctxt "#30219"
 msgid "Will cause crashes when loading, and lead to memory card failure."
-msgstr ""
+msgstr "Provocará cuelgues al cargar y fallos en la memory card."
 
 msgctxt "#30220"
 msgid "May cause rendering errors."
-msgstr ""
+msgstr "Puede provocar errores de renderizado."
 
 msgctxt "#30221"
 msgid "Will cause rendering errors."
-msgstr ""
+msgstr "Provocará errores de renderizado."
 
 msgctxt "#30222"
 msgid "Will cause some games to run too quickly. Should be disabled in almost all cases. Interpreter only."
-msgstr ""
+msgstr "Hará que algunos juegos vayan demasiado rápido. Debería estar desactivado en casi todos los casos. Solo intérprete."
 
 msgctxt "#30223"
 msgid "NTSC"
-msgstr ""
+msgstr "NTSC"
 
 msgctxt "#30224"
 msgid "PAL"
-msgstr ""
+msgstr "PAL"
 
 msgctxt "#30225"
 msgid "HLE"
-msgstr ""
+msgstr "HLE"
 
 msgctxt "#30226"
 msgid "30"
-msgstr ""
+msgstr "30"
 
 msgctxt "#30227"
 msgid "31"
-msgstr ""
+msgstr "31"
 
 msgctxt "#30228"
 msgid "32"
-msgstr ""
+msgstr "32"
 
 msgctxt "#30229"
 msgid "33"
-msgstr ""
+msgstr "33"
 
 msgctxt "#30230"
 msgid "34"
-msgstr ""
+msgstr "34"
 
 msgctxt "#30231"
 msgid "35"
-msgstr ""
+msgstr "35"
 
 msgctxt "#30232"
 msgid "36"
-msgstr ""
+msgstr "36"
 
 msgctxt "#30233"
 msgid "37"
-msgstr ""
+msgstr "37"
 
 msgctxt "#30234"
 msgid "38"
-msgstr ""
+msgstr "38"
 
 msgctxt "#30235"
 msgid "39"
-msgstr ""
+msgstr "39"
 
 msgctxt "#30236"
 msgid "40"
-msgstr ""
+msgstr "40"
 
 msgctxt "#30237"
 msgid "41"
-msgstr ""
+msgstr "41"
 
 msgctxt "#30238"
 msgid "42"
-msgstr ""
+msgstr "42"
 
 msgctxt "#30239"
 msgid "43"
-msgstr ""
+msgstr "43"
 
 msgctxt "#30240"
 msgid "44"
-msgstr ""
+msgstr "44"
 
 msgctxt "#30241"
 msgid "45"
-msgstr ""
+msgstr "45"
 
 msgctxt "#30242"
 msgid "46"
-msgstr ""
+msgstr "46"
 
 msgctxt "#30243"
 msgid "47"
-msgstr ""
+msgstr "47"
 
 msgctxt "#30244"
 msgid "48"
-msgstr ""
+msgstr "48"
 
 msgctxt "#30245"
 msgid "49"
-msgstr ""
+msgstr "49"
 
 msgctxt "#30246"
 msgid "50"
-msgstr ""
+msgstr "50"
 
 msgctxt "#30247"
 msgid "51"
-msgstr ""
+msgstr "51"
 
 msgctxt "#30248"
 msgid "52"
-msgstr ""
+msgstr "52"
 
 msgctxt "#30249"
 msgid "53"
-msgstr ""
+msgstr "53"
 
 msgctxt "#30250"
 msgid "54"
-msgstr ""
+msgstr "54"
 
 msgctxt "#30251"
 msgid "55"
-msgstr ""
+msgstr "55"
 
 msgctxt "#30252"
 msgid "56"
-msgstr ""
+msgstr "56"
 
 msgctxt "#30253"
 msgid "57"
-msgstr ""
+msgstr "57"
 
 msgctxt "#30254"
 msgid "58"
-msgstr ""
+msgstr "58"
 
 msgctxt "#30255"
 msgid "59"
-msgstr ""
+msgstr "59"
 
 msgctxt "#30256"
 msgid "60"
-msgstr ""
+msgstr "60"
 
 msgctxt "#30257"
 msgid "61"
-msgstr ""
+msgstr "61"
 
 msgctxt "#30258"
 msgid "62"
-msgstr ""
+msgstr "62"
 
 msgctxt "#30259"
 msgid "63"
-msgstr ""
+msgstr "63"
 
 msgctxt "#30260"
 msgid "64"
-msgstr ""
+msgstr "64"
 
 msgctxt "#30261"
 msgid "65"
-msgstr ""
+msgstr "65"
 
 msgctxt "#30262"
 msgid "66"
-msgstr ""
+msgstr "66"
 
 msgctxt "#30263"
 msgid "67"
-msgstr ""
+msgstr "67"
 
 msgctxt "#30264"
 msgid "68"
-msgstr ""
+msgstr "68"
 
 msgctxt "#30265"
 msgid "69"
-msgstr ""
+msgstr "69"
 
 msgctxt "#30266"
 msgid "70"
-msgstr ""
+msgstr "70"
 
 msgctxt "#30267"
 msgid "71"
-msgstr ""
+msgstr "71"
 
 msgctxt "#30268"
 msgid "72"
-msgstr ""
+msgstr "72"
 
 msgctxt "#30269"
 msgid "73"
-msgstr ""
+msgstr "73"
 
 msgctxt "#30270"
 msgid "74"
-msgstr ""
+msgstr "74"
 
 msgctxt "#30271"
 msgid "75"
-msgstr ""
+msgstr "75"
 
 msgctxt "#30272"
 msgid "76"
-msgstr ""
+msgstr "76"
 
 msgctxt "#30273"
 msgid "77"
-msgstr ""
+msgstr "77"
 
 msgctxt "#30274"
 msgid "78"
-msgstr ""
+msgstr "78"
 
 msgctxt "#30275"
 msgid "79"
-msgstr ""
+msgstr "79"
 
 msgctxt "#30276"
 msgid "80"
-msgstr ""
+msgstr "80"
 
 msgctxt "#30277"
 msgid "81"
-msgstr ""
+msgstr "81"
 
 msgctxt "#30278"
 msgid "82"
-msgstr ""
+msgstr "82"
 
 msgctxt "#30279"
 msgid "83"
-msgstr ""
+msgstr "83"
 
 msgctxt "#30280"
 msgid "84"
-msgstr ""
+msgstr "84"
 
 msgctxt "#30281"
 msgid "85"
-msgstr ""
+msgstr "85"
 
 msgctxt "#30282"
 msgid "86"
-msgstr ""
+msgstr "86"
 
 msgctxt "#30283"
 msgid "87"
-msgstr ""
+msgstr "87"
 
 msgctxt "#30284"
 msgid "88"
-msgstr ""
+msgstr "88"
 
 msgctxt "#30285"
 msgid "89"
-msgstr ""
+msgstr "89"
 
 msgctxt "#30286"
 msgid "90"
-msgstr ""
+msgstr "90"
 
 msgctxt "#30287"
 msgid "91"
-msgstr ""
+msgstr "91"
 
 msgctxt "#30288"
 msgid "92"
-msgstr ""
+msgstr "92"
 
 msgctxt "#30289"
 msgid "93"
-msgstr ""
+msgstr "93"
 
 msgctxt "#30290"
 msgid "94"
-msgstr ""
+msgstr "94"
 
 msgctxt "#30291"
 msgid "95"
-msgstr ""
+msgstr "95"
 
 msgctxt "#30292"
 msgid "96"
-msgstr ""
+msgstr "96"
 
 msgctxt "#30293"
 msgid "97"
-msgstr ""
+msgstr "97"
 
 msgctxt "#30294"
 msgid "98"
-msgstr ""
+msgstr "98"
 
 msgctxt "#30295"
 msgid "99"
-msgstr ""
+msgstr "99"
 
 msgctxt "#30296"
 msgid "100"
-msgstr ""
+msgstr "100"
 
 msgctxt "#30297"
 msgid "extra"
-msgstr ""
+msgstr "extra"
 
 msgctxt "#30298"
 msgid "blue"
-msgstr ""
+msgstr "azul"
 
 msgctxt "#30299"
 msgid "green"
-msgstr ""
+msgstr "verde"
 
 msgctxt "#30300"
 msgid "red"
-msgstr ""
+msgstr "rojo"
 
 msgctxt "#30301"
 msgid "white"
-msgstr ""
+msgstr "blanco"
 
 msgctxt "#30302"
 msgid "(Hack) Disable Pipeline Delays"
-msgstr ""
+msgstr "(Hack) Desactivar Retrasos del Pipeline"
 
 msgctxt "#30303"
 msgid "For compatibility with older emulators and broken romhacks. Not what real console does, normally should be disabled."
-msgstr ""
+msgstr "Para la compatibilidad con emuladores antiguos y romhacks defectuosos. No es lo que hace la consola real, normalmente debería estar desactivado."
 
 msgctxt "#30304"
 msgid "Show Interlaced Video"
-msgstr ""
+msgstr "Mostrar Vídeo Entrelazado"
 
 msgctxt "#30305"
 msgid "Enhanced Resolution"
@@ -1099,31 +1099,31 @@ msgstr "Resolución Mejorada"
 
 msgctxt "#30306"
 msgid "Enh. Res. Speed Hack"
-msgstr ""
+msgstr "Hack de Velocidad Res. Mej."
 
 msgctxt "#30308"
 msgid "Odd/Even Bit Hack"
-msgstr ""
+msgstr "Hack de Bit Par/Impar"
 
 msgctxt "#30309"
 msgid "Expand Screen Width"
-msgstr ""
+msgstr "Ampliar Ancho de Pantalla"
 
 msgctxt "#30310"
 msgid "Ignore Brightness Color"
-msgstr ""
+msgstr "Ignorar Color de Brillo"
 
 msgctxt "#30311"
 msgid "Disable Coordinate Check"
-msgstr ""
+msgstr "Desactivar Comprobación de Coordenadas"
 
 msgctxt "#30312"
 msgid "Lazy Screen Update"
-msgstr ""
+msgstr "Actualización de Pantalla Diferida"
 
 msgctxt "#30313"
 msgid "Repeat Flat Tex Triangles"
-msgstr ""
+msgstr "Repetir Triángulos de Textura Plana"
 
 msgctxt "#30314"
 msgid "Draw Tex-Quads as Triangles"
@@ -1143,7 +1143,7 @@ msgstr "Mezclado de Texturas"
 
 msgctxt "#30318"
 msgid "Skip every 2nd line"
-msgstr "Saltar cada 2 líneas"
+msgstr "Saltar 1 de cada 2 líneas"
 
 msgctxt "#30319"
 msgid "Lighting Effects"
@@ -1155,39 +1155,39 @@ msgstr "Iluminación Rápida"
 
 msgctxt "#30321"
 msgid "Reverb Effects"
-msgstr ""
+msgstr "Efectos de Reverberación"
 
 msgctxt "#30322"
 msgid "Disable Pipeline Delays"
-msgstr ""
+msgstr "Desactivar Retrasos del Pipeline"
 
 msgctxt "#30323"
 msgid "Disable SMC Checks"
-msgstr ""
+msgstr "Desactivar Comprobaciones SMC"
 
 msgctxt "#30324"
 msgid "Assume GTE Registers Unneeded"
-msgstr ""
+msgstr "Asumir Registros GTE Innecesarios"
 
 msgctxt "#30325"
 msgid "Disable GTE Flags"
-msgstr ""
+msgstr "Desactivar Flags GTE"
 
 msgctxt "#30326"
 msgid "Specify which BIOS to use. 'Auto' will attempt to load a real bios file from the frontend 'system' directory, falling back to high level emulation if unavailable. 'HLE' forces high level BIOS emulation. BIOS files found in the 'system' directory are also listed and can be selected directly, in which case the file is used regardless of the game's region. It is recommended to use an official bios file for better compatibility."
-msgstr ""
+msgstr "Indica qué BIOS usar. 'Automático' intenta cargar un archivo de bios real del directorio 'system' del frontend, y si no está disponible recurre a la emulación de alto nivel. 'HLE' fuerza la emulación de alto nivel de la BIOS. Los archivos de BIOS encontrados en el directorio 'system' también aparecen en la lista y se pueden seleccionar directamente, en cuyo caso el archivo se usa independientemente de la región del juego. Se recomienda usar un archivo de bios oficial para una mejor compatibilidad."
 
 msgctxt "#30327"
 msgid "Render games that do not already run in high resolution video modes (480i, 512i) at twice the native internal resolution. Improves the fidelity of 3D models at the expense of increased performance requirements. 2D elements are generally unaffected by this setting. 'Width only' also works for games using 480i mode."
-msgstr ""
+msgstr "Renderiza los juegos que no funcionan ya en modos de vídeo de alta resolución (480i, 512i) al doble de la resolución interna nativa. Mejora la fidelidad de los modelos 3D a costa de mayores requisitos de rendimiento. Los elementos 2D no suelen verse afectados por este ajuste. 'Solo ancho' también funciona con juegos que usan el modo 480i."
 
 msgctxt "#30328"
 msgid "Width only"
-msgstr ""
+msgstr "Solo ancho"
 
 msgctxt "#30329"
 msgid "Height only"
-msgstr ""
+msgstr "Solo alto"
 
 #~ msgctxt "#30015"
 #~ msgid "(GPU) Show Interlaced Video"
