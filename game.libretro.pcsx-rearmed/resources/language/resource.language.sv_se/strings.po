@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.pcsx-rearmed\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-26 08:14+0000\n"
+"PO-Revision-Date: 2026-12-26 11:55+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-pcsx-rearmed/sv_se/>\n"
 "Language: sv_se\n"
@@ -619,7 +619,7 @@ msgstr "Ange dödzonen för RetroPads vänstra analogspak när ”vridningsåtg�
 
 msgctxt "#30186"
 msgid "0%"
-msgstr "0 %"
+msgstr "0%"
 
 msgctxt "#30187"
 msgid "3%"
@@ -655,7 +655,7 @@ msgstr "20 %"
 
 msgctxt "#30195"
 msgid "23%"
-msgstr "23 %"
+msgstr "23%"
 
 msgctxt "#30196"
 msgid "25%"
