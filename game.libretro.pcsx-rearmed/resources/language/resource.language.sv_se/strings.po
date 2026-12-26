@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.pcsx-rearmed\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-26 11:55+0000\n"
+"PO-Revision-Date: 2026-12-26 11:57+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-pcsx-rearmed/sv_se/>\n"
 "Language: sv_se\n"
@@ -247,7 +247,7 @@ msgstr "Visa inmatningsinställningar"
 
 msgctxt "#30090"
 msgid "Show configuration options for all input devices: analog response, Multitaps, light guns, etc. Quick Menu may need to be toggled for this setting to take effect."
-msgstr "Visa konfigurationsalternativ för alla inmatningsenheter: analog respons, multitaps, ljuspistoler osv. Snabbmenyn kan behöva växlas för att inställningen ska gälla."
+msgstr "Visa konfigurationsalternativ för alla inmatningsenheter: analog respons, multitappar, ljuspistoler osv. Snabbmenyn kan behöva växlas för att inställningen ska gälla."
 
 msgctxt "#30091"
 msgid "System"
@@ -323,7 +323,7 @@ msgstr "Konfigurera grundläggande visningsparametrar."
 
 msgctxt "#30110"
 msgid "Enable emulation of the dithering technique used by the PSX to smooth out color banding artifacts. \"Force\" enables it even if the game turns it off. Increases performance requirements."
-msgstr "Aktivera emulering av den gitterteknik som PSX använder för att jämna ut färgbandningsartefakter. ”Tvinga” aktiverar den även om spelet stänger av den. Ökar prestandakraven."
+msgstr "Aktivera emulering av den dithering som PSX använder för att jämna ut färgbandningsartefakter. ”Tvinga” aktiverar den även om spelet stänger av den. Ökar prestandakraven."
 
 msgctxt "#30111"
 msgid "Force"
@@ -555,7 +555,7 @@ msgstr "Inmatning"
 
 msgctxt "#30170"
 msgid "Configure input devices: analog response, haptic feedback, Multitaps, light guns, etc."
-msgstr "Konfigurera inmatningsenheter: analog respons, haptisk återkoppling, multitaps, ljuspistoler osv."
+msgstr "Konfigurera inmatningsenheter: analog respons, haptisk återkoppling, multitappar, ljuspistoler osv."
 
 msgctxt "#30171"
 msgid "Specify range limits for the left and right analog sticks when input device is set to 'analog' or 'dualshock'. 'Square' bounds improve input response when using controllers with highly circular ranges that are unable to fully saturate the X and Y axes at 45 degree deflections."
@@ -599,7 +599,7 @@ msgstr "L3 + R3"
 
 msgctxt "#30181"
 msgid "Connect a virtual PSX Multitap peripheral to either controller 'Port 1' or controller 'Port 2' for 5 player simultaneous input, or to both 'Ports 1 and 2' for 8 player input. Mutlitap usage requires compatible games."
-msgstr "Anslut en virtuell PSX Multitap-kringutrustning till antingen handkontroll ”Port 1” eller ”Port 2” för samtidig inmatning från fem spelare, eller till båda ”Port 1 och 2” för inmatning från åtta spelare. Multitap-användning kräver kompatibla spel."
+msgstr "Anslut en virtuell PSX multitap-enhet till antingen handkontroll ”Port 1” eller ”Port 2” för samtidig inmatning från fem spelare, eller till båda ”Port 1 och 2” för inmatning från åtta spelare. Multitap-användning kräver kompatibla spel."
 
 msgctxt "#30182"
 msgid "Port 1"
@@ -615,7 +615,7 @@ msgstr "Port 1 och 2"
 
 msgctxt "#30185"
 msgid "Set the deadzone of the RetroPad left analog stick when simulating the 'twist' action of emulated neGcon Controllers. Used to eliminate drift/unwanted input."
-msgstr "Ange dödzonen för RetroPads vänstra analogspak när ”vridningsåtgärden” för emulerade neGcon-handkontroller simuleras. Används för att eliminera drift och oönskad inmatning."
+msgstr "Ange dödzonen för RetroPads vänstra analogspak när ”vridningsrörelsen” för emulerade neGcon-handkontroller simuleras. Används för att eliminera drift och oönskad inmatning."
 
 msgctxt "#30186"
 msgid "0%"
@@ -671,7 +671,7 @@ msgstr "30 %"
 
 msgctxt "#30199"
 msgid "Specify the analog response when using a RetroPad left analog stick to simulate the 'twist' action of emulated neGcon Controllers."
-msgstr "Ange den analoga responsen när RetroPads vänstra analogspak används för att simulera ”vridningsåtgärden” hos emulerade neGcon-handkontroller."
+msgstr "Ange den analoga responsen när RetroPads vänstra analogspak används för att simulera ”vridningsrörelsen” hos emulerade neGcon-handkontroller."
 
 msgctxt "#30200"
 msgid "Linear"
